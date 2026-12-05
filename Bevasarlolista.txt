@@ -10,3 +10,6 @@ ringlo
 sárgadinye
 cd lemez
 dvd lemez
+psp
+gta
+szilva
